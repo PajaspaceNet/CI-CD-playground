@@ -1,4 +1,4 @@
-Generated with GitHub Automate – 2026-11-09 14:33:08
+Generated with GitHub Automate – 2026-11-16 14:09:34
 # Seznam repozitářů
 
 | Name | Description | URL |
