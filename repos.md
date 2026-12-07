@@ -1,4 +1,4 @@
-Generated with GitHub Automate – 2026-11-30 17:38:21
+Generated with GitHub Automate – 2026-12-07 17:44:56
 # Seznam repozitářů
 
 | Name | Description | URL |
@@ -8,7 +8,6 @@ Generated with GitHub Automate – 2026-11-30 17:38:21
 | [certified-kubernetes-administrator-course](https://github.com/PajaspaceNet/certified-kubernetes-administrator-course) | Certified Kubernetes Administrator - CKA Course | https://github.com/PajaspaceNet/certified-kubernetes-administrator-course |
 | [Minikube_proj](https://github.com/PajaspaceNet/Minikube_proj) | Minikube -  Start FlaskApp container on Minikube /K8s simulation/ | https://github.com/PajaspaceNet/Minikube_proj |
 | [excel-vba-tools](https://github.com/PajaspaceNet/excel-vba-tools) | A collection of VBA scripts for Excel automation  | https://github.com/PajaspaceNet/excel-vba-tools |
-| [kodekloud-records-store-web-app](https://github.com/PajaspaceNet/kodekloud-records-store-web-app) | this is SRE mateials | https://github.com/PajaspaceNet/kodekloud-records-store-web-app |
 | [jboss-basic-](https://github.com/PajaspaceNet/jboss-basic-) | About  JBOSS basic instalation, configuration, HowTo  | https://github.com/PajaspaceNet/jboss-basic- |
 | [Bash_Automation_Scripts](https://github.com/PajaspaceNet/Bash_Automation_Scripts) | Bash skriptů pro automatizaci běžných úkolů. Vhodné pro začátečníky i pokročilé uživatele Bash | https://github.com/PajaspaceNet/Bash_Automation_Scripts |
 | [PajaspaceNet](https://github.com/PajaspaceNet/PajaspaceNet) | Hi , a little about myself :-) | https://github.com/PajaspaceNet/PajaspaceNet |
